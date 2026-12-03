@@ -18,13 +18,13 @@
 
 ## Диаграммалар
 ### 1. Use Case
-![Use Case](docs/diagrams/01-usecase.png)
+![Use Case](diagrams/01-usecase.png)
 
 ### 2. Class
-![Class](docs/diagrams/02-class.png)
+![Class](diagrams/02-class.png)
 
 ### 3. Activity: Бет суреті бойынша көзілдірік жақтауын таңдау
-![Activity](docs/diagrams/03-activity.png)
+![Activity](diagrams/03-activity.png)
 
 ### 4. Sequence: Бет суреті бойынша көзілдірік жақтауын таңдау
-![Sequence](docs/diagrams/04-sequence.png)
+![Sequence](diagrams/04-sequence.png)
