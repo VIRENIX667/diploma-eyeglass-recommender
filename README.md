@@ -36,3 +36,13 @@
 ### 6. Архитектура (С4)
 ![Context](diagrams/05-c4-context.png)
 ![Container](diagrams/05-c4-container.png)
+
+### 7. Интерфейс
+Figma: https://www.figma.com/design/3HM0QpxqWg5x00q7USoaBk/Diploma-Eyeglass-Recommender?node-id=0-1&t=8zXxDweDeywbrtiy-1
+![Экран 1](diagrams/ui/01-login.png)
+![Экран 5](diagrams/ui/05-recommendations.png)
+
+### 8. Сапа
+Тест-кейстер: [tests.md](docs/tests.md)
+Жобалау үлгісі, қауіпсіздік: [quality.md](docs/quality.md)
+Жобалау үлгісінің коды: [RecommendationStrategy.py](code/RecommendationStrategy.py)
