@@ -39,8 +39,15 @@
 
 ### 7. Интерфейс
 Figma: https://www.figma.com/design/3HM0QpxqWg5x00q7USoaBk/Diploma-Eyeglass-Recommender?node-id=0-1&t=8zXxDweDeywbrtiy-1
-![Экран 1](diagrams/ui/01-login.png)
-![Экран 5](diagrams/ui/05-recommendations.png)
+
+![01-login](diagrams/ui/01-login.png)
+![02-home](diagrams/ui/02-home.png)
+![03-upload](diagrams/ui/03-upload.png)
+![04-analysis](diagrams/ui/04-analysis.png)
+![05-recommendations](diagrams/ui/05-recommendations.png)
+![06-frame-detail](diagrams/ui/06-frame-detail.png)
+![07-favorites](diagrams/ui/07-favorites.png)
+![08-admin](diagrams/ui/08-admin.png)
 
 ### 8. Сапа
 Тест-кейстер: [tests.md](docs/tests.md)
